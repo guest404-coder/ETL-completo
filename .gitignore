@@ -1,0 +1,10 @@
+# Archivos que genera Python solo (no hacen falta en el repositorio)
+__pycache__/
+*.pyc
+
+# Configuración con la contraseña de PostgreSQL (se sube configuracion.ejemplo.yml en su lugar)
+ETL/configuracion.yml
+
+# Respaldo de la base transaccional sin comprimir: pesa más de 100 MB (límite de GitHub)
+# Se sube comprimido en .zip
+base de datos transaccional/*.sql

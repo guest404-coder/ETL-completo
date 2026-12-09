@@ -1,0 +1,17 @@
+# Librerías que usa el ETL. Se instalan todas con:  pip install -r requisitos.txt
+# (o una por una, por ejemplo:  pip install pandas)
+
+# Trabajar las tablas en Python (DataFrames): leer, limpiar, unir y calcular
+pandas
+
+# Crear la conexión entre Python y PostgreSQL
+sqlalchemy
+
+# Conector que entiende el idioma de PostgreSQL
+psycopg2-binary
+
+# Leer el archivo de configuración configuracion.yml
+pyyaml
+
+# Saber qué días son festivos (para la dimensión fecha)
+holidays

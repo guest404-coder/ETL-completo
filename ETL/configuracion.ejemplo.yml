@@ -1,0 +1,43 @@
+# EJEMPLO de configuración. Para usarlo:
+#   1. Copie este archivo y llame la copia "configuracion.yml" (en esta misma carpeta)
+#   2. Cambie los valores por los de su computador (sobre todo la contraseña)
+# configuracion.yml no se sube al repositorio porque tiene la contraseña.
+
+# Datos para conectarnos a la base de datos ORIGEN (la operacional, Adventure Works OLTP)
+origen:
+
+  # Servidor donde está PostgreSQL (localhost = su propio computador)
+  servidor: localhost
+
+  # Puerto de PostgreSQL (5432 es el que trae por defecto)
+  puerto: 5432
+
+  # Nombre exacto de la base origen, con sus espacios (como aparece en pgAdmin)
+  base_datos: adventure works OLTP
+
+  # Usuario de PostgreSQL
+  usuario: postgres
+
+  # Contraseña de ese usuario (la misma con la que entra a pgAdmin)
+  contrasena: su_contrasena
+
+# Datos para conectarnos a la base de datos DESTINO (la bodega con los dos datamarts)
+bodega:
+
+  # Servidor donde está la bodega
+  servidor: localhost
+
+  # Puerto de la bodega
+  puerto: 5432
+
+  # Nombre de la bodega; si no existe, el ETL la crea solo la primera vez
+  base_datos: datamart_ventas
+
+  # Usuario de PostgreSQL
+  usuario: postgres
+
+  # Contraseña de ese usuario
+  contrasena: su_contrasena
+
+# true = recarga todo aunque no haya pedidos nuevos; false = solo si hay pedidos nuevos
+forzar_carga: false
